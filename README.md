@@ -18,6 +18,7 @@ When all requirements are satisfied, the user receives a license that allows the
 The project consists of three components:
 
 - **Client Mini-Application** — Enables user authentication, registration, access requests, and device registration by MAC address. After successful authorization, the application remains in an authorized state for 5 seconds (usage simulation). A connection to the license verification server is required to access the application's functionality.
+![Figure 1](pics/figure3.png)
 
 - **License Verification Server** — Includes a web UI designed for application administrators. Features include:
   - Monitoring active users of the client software
@@ -28,8 +29,10 @@ The project consists of three components:
   - Validating licenses upon client software requests
   - Setting the minimum required client software version
   - Logging server interactions
+![Figure 1](pics/figure5.png)
 
 - **Database** — Stores all information about users, devices, and logs.
+![Figure 1](pics/figure4.png)
 
 ## 2. Repository Contents
 
